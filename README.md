@@ -8,9 +8,11 @@ publicada con GitHub Pages. El código fuente no se distribuye.
 
 - 🌐 **Página web:** https://josepin2.github.io/Editum/
 - ⬇ **Descargar la última versión:** https://github.com/josepin2/Editum/releases/latest
-- 📦 **Instalador 0.2.0:** [Editum_0.2.0_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.2.0_x64-setup.exe)
+- 📦 **Instalador 0.3.0:** [Editum_0.3.0_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.3.0_x64-setup.exe)
 
 ![Editum](docs/assets/editor.png)
+
+![Novedades al actualizar](docs/assets/whats-new.png)
 
 ## Qué es Editum
 
@@ -45,7 +47,12 @@ Internet para editar.
 - **Exportación MP4 H.264 + AAC** con aceleración por hardware (NVIDIA NVENC, Intel Quick
   Sync, AMD AMF) y reintento automático en CPU.
 - **Actualizaciones integradas**: la aplicación comprueba si hay una versión nueva
-  publicada en este repositorio y muestra el botón «Actualizar».
+  publicada en este repositorio y muestra un aviso flotante con «Descargar», el botón
+  «Nueva actualización» en la barra y «Actualizar» en Ajustes.
+- **Novedades e historial de versiones**: al abrir por primera vez una versión nueva se
+  muestra una ventana con las funciones y mejoras incluidas desde la versión anterior (o
+  de todas las versiones intermedias si se saltó alguna). El historial completo queda
+  disponible en Ajustes → Programa · Novedades, también sin conexión.
 
 ## Requisitos
 
