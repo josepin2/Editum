@@ -1,0 +1,61 @@
+# Editum
+
+**Editor de vídeo de escritorio portable para Windows, 100 % local y sin nube.**
+
+Este repositorio contiene **solo los instaladores publicados** (en la sección
+[Releases](https://github.com/josepin2/Editum/releases)) y la **página web oficial**
+publicada con GitHub Pages. El código fuente no se distribuye.
+
+- 🌐 **Página web:** https://josepin2.github.io/Editum/
+- ⬇ **Descargar la última versión:** https://github.com/josepin2/Editum/releases/latest
+- 📦 **Instalador 0.2.0:** [Editum_0.2.0_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.2.0_x64-setup.exe)
+
+![Editum](docs/assets/editor.png)
+
+## Qué es Editum
+
+Un editor de vídeo completo para Windows 10/11 (64 bits) que funciona íntegramente en tu
+equipo: tus archivos nunca salen de él. El instalador incluye todo lo necesario (motor de
+procesamiento, FFmpeg y WebView2), por lo que no requiere instalar nada más ni conexión a
+Internet para editar.
+
+### Características principales
+
+- **Línea de tiempo multipista universal**: vídeo, imagen, audio y texto en cualquier pista;
+  mover, recortar, dividir, imán, auto huecos, selección múltiple, copiar/cortar/pegar e
+  historial visual de deshacer/rehacer.
+- **Proyectos horizontales, verticales o cuadrados**: 16:9, 9:16 y 1:1 en HD, Full HD, 2K y
+  4K, con 24–60 fps. Ventana inicial para configurar nombre, orientación, calidad y fps.
+- **Efectos de color completos**: brillo, contraste, saturación, temperatura, tinte,
+  luces/sombras, nitidez, viñeta, desenfoque, B/N, sepia, invertir y desenfoque.
+- **Sombra, resplandor (glow) y borde** para imágenes, vídeos y formas, con color, grosor,
+  radio, opacidad y desplazamiento.
+- **Mis preajustes**: guarda cualquier combinación de efectos y reutilízala en otros clips
+  o proyectos.
+- **Texto, formas y emojis**: rótulos multilínea con estilos, rectángulos, círculos,
+  estrellas, flechas, degradados y más de 300 emojis como capas gráficas.
+- **Entrada/salida, transiciones y animaciones**: fundidos, deslizamientos, zoom, rebote,
+  fotogramas clave, zoom digital, rampas de velocidad, congelar e invertir.
+- **Máscaras, 3D y pantalla dividida**: máscaras con formas y pluma, deformación 3D libre,
+  zona visible/pantalla dividida y formato anamórfico 2.39:1 por pista.
+- **Audio y mezclador**: volumen y paneo por clip y pista, mute/solo, vúmetros, modo
+  mono/estéreo y compresor por clip.
+- **Voz en off y Voz IA**: grabación con micrófono en WAV sin pérdida y generación de
+  locuciones en español con voces de Microsoft Edge.
+- **Exportación MP4 H.264 + AAC** con aceleración por hardware (NVIDIA NVENC, Intel Quick
+  Sync, AMD AMF) y reintento automático en CPU.
+- **Actualizaciones integradas**: la aplicación comprueba si hay una versión nueva
+  publicada en este repositorio y muestra el botón «Actualizar».
+
+## Requisitos
+
+- Windows 10 u 11 de 64 bits.
+- No requiere Python, FFmpeg, Node ni conexión a Internet: todo va incluido en el instalador.
+
+## Créditos
+
+**Creado por José M.C — [Josepin2 (GitHub)](https://github.com/josepin2)**
+
+Derechos del autor del software. 2027.
+
+Contacto: [josetubicenter@gmail.com](mailto:josetubicenter@gmail.com)
