@@ -8,9 +8,11 @@ publicada con GitHub Pages. El código fuente no se distribuye.
 
 - 🌐 **Página web:** https://josepin2.github.io/Editum/
 - ⬇ **Descargar la última versión:** https://github.com/josepin2/Editum/releases/latest
-- 📦 **Instalador 0.3.0:** [Editum_0.3.0_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.3.0_x64-setup.exe)
+- 📦 **Instalador 0.4.0:** [Editum_0.4.0_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.4.0_x64-setup.exe)
 
 ![Editum](docs/assets/editor.png)
+
+![Plantillas de títulos](docs/assets/plantillas.png)
 
 ![Novedades al actualizar](docs/assets/whats-new.png)
 
@@ -36,6 +38,17 @@ Internet para editar.
   o proyectos.
 - **Texto, formas y emojis**: rótulos multilínea con estilos, rectángulos, círculos,
   estrellas, flechas, degradados y más de 300 emojis como capas gráficas.
+- **Plantillas de títulos**: 12 estilos de rótulo con un clic (título grande, rótulo inferior
+  para entrevistas, cita, crédito, máquina de escribir, letras una a una, pulso, giro…). Se
+  insertan en la pista «Texto» en la posición del cabezal o se aplican a un texto seleccionado
+  conservando su contenido y duración.
+- **Animaciones de texto**: entrada y salida «Máquina de escribir» (las letras aparecen una
+  tras otra sin moverse de su sitio), «Letras una a una» (fundido y leve ascenso por letra) y
+  «Giro»; además, pulso/zoom continuo y rotación continua con intensidad, periodo y velocidad
+  configurables.
+- **Seguimiento de texto a una capa**: un rótulo sigue el movimiento de otra capa (vídeo,
+  imagen, forma u otro texto), incluidos sus fotogramas clave, zona visible y entrada/salida,
+  con un desfase X/Y ajustable arrastrando el texto en el monitor.
 - **Entrada/salida, transiciones y animaciones**: fundidos, deslizamientos, zoom, rebote,
   fotogramas clave, zoom digital, rampas de velocidad, congelar e invertir.
 - **Máscaras, 3D y pantalla dividida**: máscaras con formas y pluma, deformación 3D libre,
