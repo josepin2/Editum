@@ -8,7 +8,7 @@ publicada con GitHub Pages. El código fuente no se distribuye.
 
 - 🌐 **Página web:** https://josepin2.github.io/Editum/
 - ⬇ **Descargar la última versión:** https://github.com/josepin2/Editum/releases/latest
-- 📦 **Instalador 0.4.0:** [Editum_0.4.0_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.4.0_x64-setup.exe)
+- 📦 **Instalador 0.5.0:** [Editum_0.5.0_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.5.0_x64-setup.exe)
 
 ![Editum](docs/assets/editor.png)
 
@@ -32,6 +32,15 @@ Internet para editar.
   4K, con 24–60 fps. Ventana inicial para configurar nombre, orientación, calidad y fps.
 - **Efectos de color completos**: brillo, contraste, saturación, temperatura, tinte,
   luces/sombras, nitidez, viñeta, desenfoque, B/N, sepia, invertir y desenfoque.
+- **Modos de fusión de capas**: Normal, Multiplicar, Trama, Superponer, Oscurecer, Aclarar,
+  Sobreexponer color, Subexponer color, Luz fuerte, Luz suave, Diferencia y Exclusión, con
+  vista previa en tiempo real y exportación equivalente.
+- **Fotogramas clave ampliados**: además de posición, escala y opacidad, anima Volumen,
+  Paneo, Rotación (formas), Brillo, Contraste, Saturación y Desenfoque con auto-key desde
+  Propiedades, la Consola de sonido y Efectos.
+- **Inspector lateral acoplado y redimensionable**: Propiedades, Efectos y Transiciones se
+  integran en un panel a la derecha del monitor con pestañas propias, sin tapar la biblioteca,
+  el monitor ni la línea de tiempo; su ancho y alto se ajustan arrastrando los bordes.
 - **Sombra, resplandor (glow) y borde** para imágenes, vídeos y formas, con color, grosor,
   radio, opacidad y desplazamiento.
 - **Mis preajustes**: guarda cualquier combinación de efectos y reutilízala en otros clips
@@ -50,7 +59,8 @@ Internet para editar.
   imagen, forma u otro texto), incluidos sus fotogramas clave, zona visible y entrada/salida,
   con un desfase X/Y ajustable arrastrando el texto en el monitor.
 - **Entrada/salida, transiciones y animaciones**: fundidos, deslizamientos, zoom, rebote,
-  fotogramas clave, zoom digital, rampas de velocidad, congelar e invertir.
+  fotogramas clave, zoom digital, rampas de velocidad, congelar e invertir. Los fotogramas
+  clave de Brillo, Contraste, Saturación y Desenfoque se editan directamente en Efectos.
 - **Máscaras, 3D y pantalla dividida**: máscaras con formas y pluma, deformación 3D libre,
   zona visible/pantalla dividida y formato anamórfico 2.39:1 por pista.
 - **Audio y mezclador**: volumen y paneo por clip y pista, mute/solo, vúmetros, modo
