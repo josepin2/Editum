@@ -8,7 +8,7 @@ publicada con GitHub Pages. El código fuente no se distribuye.
 
 - 🌐 **Página web:** https://josepin2.github.io/Editum/
 - ⬇ **Descargar la última versión:** https://github.com/josepin2/Editum/releases/latest
-- 📦 **Instalador 0.6.0:** [Editum_0.6.0_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.6.0_x64-setup.exe)
+- 📦 **Instalador 0.6.1:** [Editum_0.6.1_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.6.1_x64-setup.exe)
 
 ![Editum](docs/assets/editor.png)
 
@@ -25,6 +25,9 @@ Internet para editar.
 
 ### Características principales
 
+- **Actualizaciones descargadas directamente desde la app**: el botón «Actualizar» / «Descargar»
+  baja el instalador dentro de Editum, con progreso y verificación SHA-256, y lo guarda en
+  Descargas; no hace falta abrir el navegador ni iniciar sesión en GitHub (sin líos de 2FA).
 - **Barra de menús clásica**: Archivo, Edición, Ver y Programa con todas las acciones organizadas
   (con iconos y atajos actuales) y Mezclador siempre a un clic a la derecha; «Acerca de Editum»
   está en Programa.
@@ -87,9 +90,10 @@ Internet para editar.
   locuciones en español con voces de Microsoft Edge.
 - **Exportación MP4 H.264 + AAC** con aceleración por hardware (NVIDIA NVENC, Intel Quick
   Sync, AMD AMF) y reintento automático en CPU.
-- **Actualizaciones integradas**: la aplicación comprueba si hay una versión nueva
-  publicada en este repositorio y muestra un aviso flotante con «Descargar», la opción
-  «Nueva actualización» en el menú Programa y «Actualizar» en Ajustes.
+- **Actualizaciones integradas sin navegador**: la aplicación comprueba si hay una versión nueva
+  publicada en este repositorio y la descarga directamente dentro de la propia app (con progreso,
+  porcentaje, tamaño y verificación SHA-256) en la carpeta Descargas; al terminar ofrece abrir la
+  carpeta para ejecutar el instalador. Disponible desde el aviso flotante, el menú Programa y Ajustes.
 - **Novedades e historial de versiones**: al abrir por primera vez una versión nueva se
   muestra una ventana con las funciones y mejoras incluidas desde la versión anterior (o
   de todas las versiones intermedias si se saltó alguna). El historial completo queda
