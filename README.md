@@ -8,7 +8,7 @@ publicada con GitHub Pages. El código fuente no se distribuye.
 
 - 🌐 **Página web:** https://josepin2.github.io/Editum/
 - ⬇ **Descargar la última versión:** https://github.com/josepin2/Editum/releases/latest
-- 📦 **Instalador 0.5.0:** [Editum_0.5.0_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.5.0_x64-setup.exe)
+- 📦 **Instalador 0.6.0:** [Editum_0.6.0_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.6.0_x64-setup.exe)
 
 ![Editum](docs/assets/editor.png)
 
@@ -25,6 +25,24 @@ Internet para editar.
 
 ### Características principales
 
+- **Barra de menús clásica**: Archivo, Edición, Ver y Programa con todas las acciones organizadas
+  (con iconos y atajos actuales) y Mezclador siempre a un clic a la derecha; «Acerca de Editum»
+  está en Programa.
+- **Reproducción en bucle In / Out**: marca el inicio y el fin en el cabezal (botones In/Out o
+  teclas I/O), activa ↻ Bucle (L) y la reproducción vuelve a In sin detenerse; marcadores IN/OUT
+  arrastrables y ajustados al fotograma para ajustar efectos con precisión.
+- **Vista previa a pantalla completa y zoom/encuadre del monitor**: F11 o botón de pantalla
+  completa (Esc sale), zoom del 25 % al 400 % con Ajustar, herramienta Mover, botón central del
+  ratón y Ctrl + rueda, manteniendo siempre la proporción del proyecto.
+- **Guías y zonas seguras**: regla de tercios, rejilla 4×4, zonas seguras de acción (90 %) y
+  título (80 %), ejes centrales, y guías inteligentes de alineación al arrastrar capas en el
+  monitor (bordes y centros del lienzo y de otras capas; Alt las desactiva).
+- **Atajos de teclado personalizables y chuleta integrada**: Programa → Atajos de teclado… (o F1)
+  permite consultar todos los atajos y cambiarlos, añadir alternativos, quitar, restablecer y
+  resolver conflictos; se guardan por equipo.
+- **Modo enfoque y paneles ocultables**: oculta Biblioteca, Inspector, tarjeta de herramientas y
+  línea de tiempo desde Ver, o activa Modo enfoque (F10; Esc sale) para dejar monitor y línea de
+  tiempo con el máximo espacio.
 - **Línea de tiempo multipista universal**: vídeo, imagen, audio y texto en cualquier pista;
   mover, recortar, dividir, imán, auto huecos, selección múltiple, copiar/cortar/pegar e
   historial visual de deshacer/rehacer.
@@ -70,8 +88,8 @@ Internet para editar.
 - **Exportación MP4 H.264 + AAC** con aceleración por hardware (NVIDIA NVENC, Intel Quick
   Sync, AMD AMF) y reintento automático en CPU.
 - **Actualizaciones integradas**: la aplicación comprueba si hay una versión nueva
-  publicada en este repositorio y muestra un aviso flotante con «Descargar», el botón
-  «Nueva actualización» en la barra y «Actualizar» en Ajustes.
+  publicada en este repositorio y muestra un aviso flotante con «Descargar», la opción
+  «Nueva actualización» en el menú Programa y «Actualizar» en Ajustes.
 - **Novedades e historial de versiones**: al abrir por primera vez una versión nueva se
   muestra una ventana con las funciones y mejoras incluidas desde la versión anterior (o
   de todas las versiones intermedias si se saltó alguna). El historial completo queda
