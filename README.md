@@ -8,7 +8,7 @@ publicada con GitHub Pages. El código fuente no se distribuye.
 
 - 🌐 **Página web:** https://josepin2.github.io/Editum/
 - ⬇ **Descargar la última versión:** https://github.com/josepin2/Editum/releases/latest
-- 📦 **Instalador 0.7.2:** [Editum_0.7.2_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.7.2_x64-setup.exe)
+- 📦 **Instalador 0.7.4:** [Editum_0.7.4_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.7.4_x64-setup.exe)
 
 ![Editum](docs/assets/editor.png)
 
@@ -25,6 +25,19 @@ Internet para editar.
 
 ### Características principales
 
+- **Actualización en un solo clic corregida (0.7.4)**: al pulsar «Instalar ahora», el instalador se
+  abre fuera del proceso de Editum (a través del Explorador) y Editum se cierra automáticamente justo
+  después, de modo que la instalación continúa sin el aviso «Editum está abierto» y sin que se cierre
+  el instalador. El instalador 0.7.4 también se relanza a sí mismo fuera del proceso de la app si lo
+  lanza una versión antigua (0.7.3 o anterior).
+- **Buscador, filtros y orden en la biblioteca de medios (0.7.3)**: busca archivos por nombre o por
+  tipo (vídeo, imagen, audio, texto, forma…), sin distinguir mayúsculas ni acentos; filtra por tipo
+  (Todo, Vídeos, Imágenes, Audios, Textos y Formas) y ordena por orden de importación, nombre
+  (A→Z / Z→A, con orden numérico natural), fecha de modificación del archivo o duración, con botón
+  ↑/↓ para invertir. El criterio y la dirección se recuerdan entre sesiones.
+- **Nueva pantalla de carga (0.7.3)**: logo grande de Editum (el mismo de «Acerca de Editum») con
+  halo dorado, la palabra Editum en degradado dorado con brillo, línea divisoria dorada e indicador
+  de carga.
 - **Nuevo icono y diseño dorado (0.7.1)**: icono propio de Editum (marco dorado, tira de película y
   triángulo de reproducción dorado) en el ejecutable, el instalador y el desinstalador de Windows, la
   barra de tareas, los accesos directos y la ventana «Acerca de Editum». El título de la barra
@@ -106,8 +119,9 @@ Internet para editar.
 - **Actualizaciones integradas sin navegador**: la aplicación comprueba si hay una versión nueva
   publicada en este repositorio, descarga el instalador dentro de la propia app (con progreso,
   porcentaje, tamaño y verificación SHA-256) y, al terminar, «Instalar ahora» lo ejecuta
-  directamente. Por seguridad, el instalador solo se ejecuta si está en la carpeta Descargas (o en
-  %APPDATA%\Editum\updates) y su huella SHA-256 coincide con la descargada. Disponible desde el
+  directamente: el instalador se abre fuera del proceso de Editum y la app se cierra sola para
+  instalar (0.7.4). Por seguridad, el instalador solo se ejecuta si está en la carpeta Descargas (o
+  en %APPDATA%\Editum\updates) y su huella SHA-256 coincide con la descargada. Disponible desde el
   aviso flotante, el menú Programa y Ajustes.
 - **Novedades e historial de versiones**: al abrir por primera vez una versión nueva se
   muestra una ventana con las funciones y mejoras incluidas desde la versión anterior (o
