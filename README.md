@@ -8,7 +8,7 @@ publicada con GitHub Pages. El código fuente no se distribuye.
 
 - 🌐 **Página web:** https://josepin2.github.io/Editum/
 - ⬇ **Descargar la última versión:** https://github.com/josepin2/Editum/releases/latest
-- 📦 **Instalador 0.7.1:** [Editum_0.7.1_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.7.1_x64-setup.exe)
+- 📦 **Instalador 0.7.2:** [Editum_0.7.2_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.7.2_x64-setup.exe)
 
 ![Editum](docs/assets/editor.png)
 
@@ -36,9 +36,11 @@ Internet para editar.
 - **Importar carpetas y detectar duplicados (0.7.0)**: importación recursiva de carpetas, omisión de
   duplicados por contenido (huella SHA-256) aunque tengan otro nombre e informe de importación con
   lo importado, los duplicados y los errores.
-- **Actualizaciones descargadas directamente desde la app**: el botón «Actualizar» / «Descargar»
-  baja el instalador dentro de Editum, con progreso y verificación SHA-256, y lo guarda en
-  Descargas; no hace falta abrir el navegador ni iniciar sesión en GitHub (sin líos de 2FA).
+- **Actualizaciones en un solo clic desde la app (0.7.2)**: el botón «Actualizar» / «Descargar»
+  baja el instalador dentro de Editum, con progreso y verificación SHA-256; al terminar, el botón
+  «Instalar ahora» ejecuta directamente el instalador descargado, sin abrir el navegador, sin
+  iniciar sesión en GitHub (sin líos de 2FA) y sin buscar el archivo en Descargas. El botón de
+  carpeta queda como opción secundaria.
 - **Barra de menús clásica**: Archivo, Edición, Ver y Programa con todas las acciones organizadas
   (con iconos y atajos actuales) y Mezclador siempre a un clic a la derecha; «Acerca de Editum»
   está en Programa.
@@ -102,9 +104,11 @@ Internet para editar.
 - **Exportación MP4 H.264 + AAC** con aceleración por hardware (NVIDIA NVENC, Intel Quick
   Sync, AMD AMF) y reintento automático en CPU.
 - **Actualizaciones integradas sin navegador**: la aplicación comprueba si hay una versión nueva
-  publicada en este repositorio y la descarga directamente dentro de la propia app (con progreso,
-  porcentaje, tamaño y verificación SHA-256) en la carpeta Descargas; al terminar ofrece abrir la
-  carpeta para ejecutar el instalador. Disponible desde el aviso flotante, el menú Programa y Ajustes.
+  publicada en este repositorio, descarga el instalador dentro de la propia app (con progreso,
+  porcentaje, tamaño y verificación SHA-256) y, al terminar, «Instalar ahora» lo ejecuta
+  directamente. Por seguridad, el instalador solo se ejecuta si está en la carpeta Descargas (o en
+  %APPDATA%\Editum\updates) y su huella SHA-256 coincide con la descargada. Disponible desde el
+  aviso flotante, el menú Programa y Ajustes.
 - **Novedades e historial de versiones**: al abrir por primera vez una versión nueva se
   muestra una ventana con las funciones y mejoras incluidas desde la versión anterior (o
   de todas las versiones intermedias si se saltó alguna). El historial completo queda
