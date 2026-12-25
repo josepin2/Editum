@@ -4,12 +4,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Editum — Editor de vídeo de escritorio, 100 % local</title>
-  <meta name="description" content="Editum es un editor de vídeo de escritorio portable para Windows, 100 % local y sin nube. Actualizaciones descargadas directamente desde la app sin navegador, bucle In/Out, atajos personalizables y chuleta, vista previa a pantalla completa, zoom y encuadre del monitor, guías y zonas seguras, modo enfoque, línea de tiempo multipista, efectos completos de color, texto con plantillas y animaciones, formas, voz IA, exportación 4K y novedades al actualizar." />
+  <meta name="description" content="Editum es un editor de vídeo de escritorio portable para Windows, 100 % local y sin nube. Nuevo icono y diseño dorado, proxies para editar 4K con fluidez, importación de carpetas sin duplicados, actualizaciones descargadas directamente desde la app sin navegador, bucle In/Out, atajos personalizables y chuleta, vista previa a pantalla completa, zoom y encuadre del monitor, guías y zonas seguras, modo enfoque, línea de tiempo multipista, efectos completos de color, texto con plantillas y animaciones, formas, voz IA, exportación 4K y novedades al actualizar." />
   <meta property="og:title" content="Editum — Editor de vídeo de escritorio" />
   <meta property="og:description" content="Edita vídeo en tu PC sin nube y sin límites. Portable para Windows, 100 % local." />
   <meta property="og:image" content="https://josepin2.github.io/Editum/assets/editor.png" />
   <meta property="og:type" content="website" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2366a3ff'/%3E%3Cstop offset='.55' stop-color='%233d7eff'/%3E%3Cstop offset='1' stop-color='%23c084fc'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Segoe UI,Arial' font-size='38' font-weight='800' fill='white'%3EE%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/png" href="assets/icono.png" />
   <style>
     :root {
       --bg: #0c0e13;
@@ -21,9 +21,9 @@
       --text: #eef1f6;
       --dim: #a7aebb;
       --faint: #7c8494;
-      --accent: #4d8dff;
-      --accent-2: #8b7bff;
-      --accent-3: #f472b6;
+      --accent: #f2b53c;
+      --accent-2: #f0a820;
+      --accent-3: #ffe680;
       --green: #34d399;
       --radius: 16px;
       --max: 1180px;
@@ -35,13 +35,13 @@
       font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
       color: var(--text);
       background:
-        radial-gradient(900px 520px at 82% -8%, rgba(124, 92, 191, 0.20), transparent 60%),
-        radial-gradient(820px 480px at 8% -4%, rgba(61, 126, 255, 0.20), transparent 60%),
+        radial-gradient(900px 520px at 82% -8%, rgba(201, 131, 14, 0.16), transparent 60%),
+        radial-gradient(820px 480px at 8% -4%, rgba(248, 200, 64, 0.16), transparent 60%),
         var(--bg);
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
     }
-    a { color: #8ab4ff; text-decoration: none; }
+    a { color: #ffd45c; text-decoration: none; }
     a:hover { text-decoration: underline; }
     img { max-width: 100%; display: block; }
     .wrap { max-width: var(--max); margin: 0 auto; padding: 0 22px; }
@@ -50,16 +50,14 @@
     header.top {
       position: sticky; top: 0; z-index: 50;
       backdrop-filter: blur(12px);
-      background: rgba(12, 14, 19, 0.78);
+      background: rgba(14, 12, 9, 0.80);
       border-bottom: 1px solid var(--border);
     }
     .top-inner { display: flex; align-items: center; gap: 18px; height: 62px; }
     .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; letter-spacing: .02em; color: var(--text); }
     .brand .logo {
-      width: 32px; height: 32px; border-radius: 9px; display: grid; place-items: center;
-      background: linear-gradient(145deg, #66a3ff, #3d7eff 55%, #a78bfa);
-      box-shadow: 0 6px 16px rgba(61, 126, 255, .45), inset 0 1px 0 rgba(255,255,255,.35);
-      font-size: 17px; font-weight: 800; color: #fff;
+      width: 32px; height: 32px; border-radius: 9px; display: block; object-fit: contain;
+      box-shadow: 0 6px 16px rgba(240, 170, 40, .35);
     }
     .brand:hover { text-decoration: none; }
     nav.links { display: flex; align-items: center; gap: 4px; margin-left: 12px; }
@@ -67,7 +65,7 @@
       color: var(--dim); font-size: 13.5px; font-weight: 600;
       padding: 7px 11px; border-radius: 8px;
     }
-    nav.links a:hover { color: var(--text); background: rgba(255,255,255,.06); text-decoration: none; }
+    nav.links a:hover { color: #ffe9b0; background: rgba(248, 200, 64, .10); text-decoration: none; }
     .top-spacer { flex: 1; }
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
@@ -77,10 +75,10 @@
     }
     .btn:hover { transform: translateY(-1px); }
     .btn-primary {
-      color: #fff;
-      background: linear-gradient(145deg, #66a3ff, #3d7eff 55%, #5b6cff);
-      border-color: rgba(255,255,255,.28);
-      box-shadow: 0 10px 26px rgba(61, 126, 255, .38), inset 0 1px 0 rgba(255,255,255,.35);
+      color: #1a1305;
+      background: linear-gradient(180deg, #ffdc6e 0%, #f7c241 50%, #e39d1c 100%);
+      border-color: #ffdf7c;
+      box-shadow: 0 10px 26px rgba(240, 170, 40, .38), inset 0 1px 0 rgba(255,255,255,.40);
     }
     .btn-primary:hover { filter: brightness(1.08); }
     .btn-ghost {
@@ -109,7 +107,7 @@
       font-weight: 800;
     }
     h1.hero-title .grad {
-      background: linear-gradient(92deg, #7db1ff 0%, #a78bfa 48%, #f472b6 100%);
+      background: linear-gradient(92deg, #fff0a8 0%, #f8c840 48%, #e39d1c 100%);
       -webkit-background-clip: text; background-clip: text; color: transparent;
     }
     .hero-sub { max-width: 720px; margin: 0 auto 26px; color: var(--dim); font-size: clamp(15px, 1.7vw, 18px); }
@@ -120,15 +118,15 @@
     .shot-frame {
       position: relative; margin: 34px auto 0; max-width: 1080px;
       padding: 1px; border-radius: 20px;
-      background: linear-gradient(140deg, rgba(102,163,255,.65), rgba(167,139,250,.35) 40%, rgba(244,114,182,.35) 75%, rgba(255,255,255,.08));
-      box-shadow: 0 40px 90px rgba(0,0,0,.55), 0 0 70px rgba(61,126,255,.18);
+      background: linear-gradient(140deg, rgba(255,230,128,.65), rgba(248,200,64,.35) 40%, rgba(201,131,14,.35) 75%, rgba(255,255,255,.08));
+      box-shadow: 0 40px 90px rgba(0,0,0,.55), 0 0 70px rgba(240,170,40,.18);
     }
-    .shot-frame img { border-radius: 19px; width: 100%; height: auto; cursor: zoom-in; background: #0c0e13; }
+    .shot-frame img { border-radius: 19px; width: 100%; height: auto; cursor: zoom-in; background: #0f0d0a; }
 
     /* Secciones */
     section { padding: 74px 0 10px; }
     .sec-head { text-align: center; max-width: 760px; margin: 0 auto 36px; }
-    .eyebrow { color: #8ab4ff; font-weight: 800; font-size: 12px; letter-spacing: .16em; text-transform: uppercase; }
+    .eyebrow { color: #ffd45c; font-weight: 800; font-size: 12px; letter-spacing: .16em; text-transform: uppercase; }
     h2.sec-title { font-size: clamp(26px, 3.4vw, 38px); letter-spacing: -0.015em; margin: 8px 0 10px; line-height: 1.15; }
     .sec-sub { color: var(--dim); font-size: 15.5px; }
 
@@ -140,11 +138,11 @@
       padding: 20px 20px 18px;
       transition: border-color .15s ease, transform .15s ease;
     }
-    .feat:hover { border-color: rgba(102,163,255,.45); transform: translateY(-2px); }
+    .feat:hover { border-color: rgba(248,200,64,.5); transform: translateY(-2px); }
     .feat .ico {
       width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center;
       font-size: 21px; margin-bottom: 12px;
-      background: rgba(61,126,255,.13); border: 1px solid rgba(102,163,255,.30);
+      background: rgba(248,200,64,.12); border: 1px solid rgba(248,200,64,.30);
     }
     .feat h3 { margin: 0 0 6px; font-size: 15.5px; letter-spacing: -0.01em; }
     .feat p { margin: 0; color: var(--dim); font-size: 13.5px; line-height: 1.55; }
@@ -155,7 +153,7 @@
       margin: 0; background: var(--panel); border: 1px solid var(--border);
       border-radius: var(--radius); overflow: hidden;
     }
-    .gallery .img-wrap { padding: 10px; background: #0b0d12; }
+    .gallery .img-wrap { padding: 10px; background: #0f0d0a; }
     .gallery img { border-radius: 10px; width: 100%; cursor: zoom-in; border: 1px solid rgba(255,255,255,.05); }
     .gallery figcaption { padding: 12px 16px 15px; font-size: 13.5px; color: var(--dim); }
     .gallery figcaption b { color: var(--text); display: block; font-size: 14.5px; margin-bottom: 2px; }
@@ -167,9 +165,9 @@
     .download-card {
       display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 26px;
       background:
-        radial-gradient(500px 260px at 0% 0%, rgba(61,126,255,.18), transparent 65%),
+        radial-gradient(500px 260px at 0% 0%, rgba(248,200,64,.16), transparent 65%),
         linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01)), var(--panel);
-      border: 1px solid rgba(102,163,255,.32);
+      border: 1px solid rgba(248,200,64,.32);
       border-radius: 20px; padding: 30px 30px 26px;
       box-shadow: 0 24px 60px rgba(0,0,0,.35);
     }
@@ -178,7 +176,7 @@
     .dl-meta { display: flex; gap: 8px; flex-wrap: wrap; margin: 14px 0 0; }
     .chip { font-size: 12px; font-weight: 700; color: var(--dim); background: rgba(255,255,255,.05); border: 1px solid var(--border); padding: 5px 10px; border-radius: 999px; }
     .notes { background: rgba(0,0,0,.22); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; }
-    .notes h4 { margin: 0 0 10px; font-size: 13px; text-transform: uppercase; letter-spacing: .1em; color: #8ab4ff; }
+    .notes h4 { margin: 0 0 10px; font-size: 13px; text-transform: uppercase; letter-spacing: .1em; color: #ffd45c; }
     .notes ul { margin: 0; padding-left: 18px; color: var(--dim); font-size: 13.5px; }
     .notes li { margin-bottom: 6px; }
     .notes li:last-child { margin-bottom: 0; }
@@ -190,10 +188,9 @@
       border: 1px solid var(--border); border-radius: 20px; padding: 30px 26px;
     }
     .credits-logo {
-      width: 62px; height: 62px; border-radius: 18px; margin: 0 auto 12px;
-      display: grid; place-items: center; font-size: 30px; font-weight: 800; color: #fff;
-      background: linear-gradient(145deg, #66a3ff, #3d7eff 55%, #7c5cbf);
-      box-shadow: 0 10px 26px rgba(61,126,255,.4), inset 0 1px 0 rgba(255,255,255,.35);
+      width: 104px; height: 104px; margin: 0 auto 14px;
+      display: block; object-fit: contain;
+      filter: drop-shadow(0 10px 22px rgba(0,0,0,.55));
     }
     .credits-card .author { font-size: 16px; font-weight: 700; }
     .credits-card .rights { color: var(--dim); font-size: 13.5px; margin-top: 4px; }
@@ -234,7 +231,7 @@
 
 <header class="top">
   <div class="wrap top-inner">
-    <a class="brand" href="#inicio"><span class="logo">E</span> Editum</a>
+    <a class="brand" href="#inicio"><img class="logo" src="assets/icono.png" alt="Icono de Editum" width="32" height="32" /> Editum</a>
     <nav class="links">
       <a href="#caracteristicas">Características</a>
       <a href="#capturas">Capturas</a>
@@ -242,25 +239,26 @@
       <a href="#creditos">Créditos</a>
     </nav>
     <div class="top-spacer"></div>
-    <a class="btn btn-primary btn-sm" href="https://github.com/josepin2/Editum/releases/latest/download/Editum_0.6.1_x64-setup.exe">Descargar</a>
+    <a class="btn btn-primary btn-sm" href="https://github.com/josepin2/Editum/releases/latest/download/Editum_0.7.1_x64-setup.exe">Descargar</a>
   </div>
 </header>
 
 <main id="inicio">
   <div class="wrap">
     <section class="hero" style="padding-bottom: 0;">
-      <span class="pill"><span class="dot"></span> Versión 0.6.1 · Windows 10/11 · 100 % local</span>
+      <span class="pill"><span class="dot"></span> Versión 0.7.1 · Windows 10/11 · 100 % local</span>
       <h1 class="hero-title">Edita vídeo en tu PC. <span class="grad">Sin nube y sin límites.</span></h1>
       <p class="hero-sub">
         Editum es un editor de vídeo de escritorio <b>portable</b> inspirado en los grandes,
-        con bucle In/Out, atajos personalizables y chuleta integrada, vista previa a pantalla completa,
+        con proxies para editar 4K con fluidez, importación de carpetas sin duplicados, bucle In/Out,
+        atajos personalizables y chuleta integrada, vista previa a pantalla completa,
         zoom y encuadre del monitor, guías y zonas seguras, modo enfoque, línea de tiempo multipista,
         efectos de color completos, modos de fusión, plantillas de títulos, animaciones y seguimiento de
         rótulos, formas, voz con IA y exportación hasta 4K. Todo se procesa en tu equipo: tus archivos
         nunca salen de él.
       </p>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="https://github.com/josepin2/Editum/releases/latest/download/Editum_0.6.1_x64-setup.exe">⬇ Descargar para Windows</a>
+        <a class="btn btn-primary" href="https://github.com/josepin2/Editum/releases/latest/download/Editum_0.7.1_x64-setup.exe">⬇ Descargar para Windows</a>
         <a class="btn btn-ghost" href="https://github.com/josepin2/Editum" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
       <div class="hero-meta">
@@ -284,6 +282,9 @@
         <p class="sec-sub">Un editor completo y ligero, pensado para trabajar rápido sin suscripciones ni conexión a Internet.</p>
       </div>
       <div class="features">
+        <div class="feat"><div class="ico">✨</div><h3>Nuevo icono y diseño dorado</h3><p>Nuevo icono de Editum con marco, tira de película y triángulo de reproducción en dorado, presente en el ejecutable, el instalador, la barra de tareas y «Acerca de Editum». El título, los botones, la tarjeta de herramientas, el reproductor y los paneles lucen la misma paleta dorada.</p></div>
+        <div class="feat"><div class="ico">⚡</div><h3>Proxies para editar 4K con fluidez</h3><p>Genera copias ligeras en 1080p, 720p o 540p de los vídeos 2K/4K y elige entre original o proxies para la previsualización. Se generan en segundo plano, se reutilizan mientras el original no cambie y la exportación siempre usa los archivos originales.</p></div>
+        <div class="feat"><div class="ico">📁</div><h3>Importar carpetas sin duplicados</h3><p>Importa una carpeta entera de forma recursiva, omite los archivos repetidos por contenido (huella SHA-256) aunque tengan otro nombre y muestra un informe con lo importado, los duplicados y los errores.</p></div>
         <div class="feat"><div class="ico">⬇️</div><h3>Actualizaciones sin navegador</h3><p>El botón «Actualizar» descarga el instalador directamente dentro de Editum, con progreso, tamaño y verificación SHA-256, y lo guarda en Descargas. Sin abrir el navegador ni iniciar sesión en GitHub (sin líos de 2FA).</p></div>
         <div class="feat"><div class="ico">🔁</div><h3>Bucle In / Out</h3><p>Marca el inicio y el fin del rango en el cabezal (In / Out o teclas I/O), activa el bucle con L y ajusta efectos con precisión: la reproducción vuelve a In sin detenerse. Marcadores IN/OUT arrastrables y ajustados al fotograma.</p></div>
         <div class="feat"><div class="ico">⌨️</div><h3>Atajos personalizables y chuleta</h3><p>Consulta todos los atajos dentro de la app (F1 o Programa → Atajos de teclado) y cámbialos a tu gusto: añade alternativos, quita, restablece y resuelve conflictos. Se guardan en el equipo.</p></div>
@@ -371,12 +372,12 @@
       </div>
       <div class="download-card">
         <div>
-          <h3>Editum 0.6.1 para Windows</h3>
+          <h3>Editum 0.7.1 para Windows</h3>
           <p>
             Instalador NSIS para Windows 10/11 de 64 bits. Incluye el motor de procesamiento,
             FFmpeg y WebView2 embebido, así que funciona incluso en equipos sin conexión.
           </p>
-          <a class="btn btn-primary" href="https://github.com/josepin2/Editum/releases/latest/download/Editum_0.6.1_x64-setup.exe">⬇ Descargar Editum_0.6.1_x64-setup.exe</a>
+          <a class="btn btn-primary" href="https://github.com/josepin2/Editum/releases/latest/download/Editum_0.7.1_x64-setup.exe">⬇ Descargar Editum_0.7.1_x64-setup.exe</a>
           <div style="margin-top: 12px;">
             <a href="https://github.com/josepin2/Editum/releases" target="_blank" rel="noopener">Ver todas las versiones en GitHub →</a>
           </div>
@@ -388,25 +389,20 @@
           </div>
         </div>
         <div class="notes">
-          <h4>Novedades de la 0.6.1</h4>
+          <h4>Novedades de la 0.7.1</h4>
           <ul>
-            <li><b>Actualizaciones sin navegador ni 2FA</b>: el botón «Actualizar» / «Descargar» descarga el instalador directamente dentro de Editum, con progreso, porcentaje, tamaño y verificación SHA-256, y lo guarda en la carpeta Descargas; al terminar ofrece abrir la carpeta. Ya no hace falta pasar por la web de GitHub ni iniciar sesión.</li>
-            <li><b>Aviso flotante y Ajustes</b>: muestran el progreso de la descarga directa y el estado final; la opción «Nueva actualización» del menú Programa usa la misma descarga integrada.</li>
-            <li>Incluye todo lo de la 0.6.0: bucle In/Out, atajos personalizables y chuleta, pantalla completa, zoom/encuadre, guías y zonas seguras, modo enfoque, menús clásicos, pistas automáticas en la más alta libre y corrección del monitor.</li>
+            <li><b>Nuevo icono de Editum</b>: marco dorado sobre fondo oscuro con tira de película, triángulo de reproducción dorado y el nombre Editum. Se usa en el ejecutable, el instalador y el desinstalador de Windows, la barra de tareas, los accesos directos y la ventana «Acerca de Editum», donde aparece a mayor tamaño.</li>
+            <li><b>Nueva identidad visual dorada</b>: el título Editum de la barra superior, los botones, la tarjeta de herramientas, el reproductor (reproducir, transporte, volumen, Voz IA y barra del monitor) y los estados activos de diálogos y paneles pasan de los colores azules genéricos a la paleta dorada del icono.</li>
           </ul>
-          <h4 style="margin-top:14px;">Novedades de la 0.6.0</h4>
+          <h4 style="margin-top:14px;">Novedades de la 0.7.0</h4>
           <ul>
-            <li><b>Reproducción en bucle In / Out</b>: botones In, Out, ↻ Bucle y ×, franja cian con marcadores IN/OUT arrastrables y atajos I, O y L. La reproducción vuelve a In sin detenerse para ajustar efectos con precisión.</li>
-            <li><b>Atajos personalizables y chuleta integrada</b>: consulta todos los atajos con F1 y cámbialos, añade alternativos, quita o restablece acciones con aviso de conflictos y reasignación; se guardan por equipo.</li>
-            <li><b>Pantalla completa, zoom y encuadre del monitor</b>: vista previa a pantalla completa (F11 / Esc), zoom del 25 % al 400 %, Ajustar, herramienta Mover, botón central del ratón y Ctrl + rueda.</li>
-            <li><b>Guías y zonas seguras</b>: regla de tercios, rejilla 4×4, zonas seguras de acción 90 % y título 80 %, ejes centrales y guías inteligentes de alineación al arrastrar capas (Alt las desactiva).</li>
-            <li><b>Modo enfoque y paneles ocultables</b>: oculta Biblioteca, Inspector, tarjeta de herramientas o línea de tiempo desde Ver; Modo enfoque (F10 / Esc) deja monitor y línea de tiempo con el máximo espacio.</li>
-            <li><b>Barra de menús clásica</b> (Archivo, Edición, Ver y Programa) con Mezclador siempre fuera y «Acerca de Editum» en Programa.</li>
-            <li><b>Pistas automáticas mejoradas</b>: textos, plantillas, formas, voz en off y doble clic en biblioteca van siempre a la pista más alta libre (Pista 1, si no la 2…), y solo crean una nueva arriba si todas están ocupadas.</li>
-            <li><b>Corrección</b>: el texto y su recuadro de selección ya coinciden siempre en el monitor, sin deformarse el lienzo al abrir el inspector.</li>
-            <li>Incluye todo lo de la 0.5.0: modos de fusión, fotogramas clave ampliados, inspector lateral acoplado, plantillas de títulos, animaciones de texto y seguimiento.</li>
+            <li><b>Proxies y calidad de previsualización</b>: genera copias ligeras (1080p, 720p o 540p) de los vídeos 2K/4K para editar con fluidez; se reutilizan entre sesiones y solo se usan en la previsualización: la exportación siempre emplea los archivos originales.</li>
+            <li><b>Importar una carpeta entera</b>: desde Archivo → Importar carpeta… se importan de forma recursiva todos los vídeos, imágenes y audios de la carpeta y sus subcarpetas.</li>
+            <li><b>Detección de duplicados por contenido</b>: al importar se calcula la huella SHA-256 de cada archivo y se omiten los duplicados aunque tengan otro nombre; si hay duplicados o errores se muestra un informe con el detalle.</li>
+            <li>Incluye todo lo de la <b>0.6.1</b> (actualizaciones descargadas directamente desde la app, sin navegador ni 2FA) y la <b>0.6.0</b> (bucle In/Out, atajos personalizables y chuleta, pantalla completa, zoom y encuadre del monitor, guías y zonas seguras, modo enfoque, paneles ocultables, barra de menús clásica y «Acerca de Editum» en Programa).</li>
           </ul>
         </div>
+
       </div>
     </section>
   </div>
@@ -418,8 +414,8 @@
         <h2 class="sec-title">Hecho por y para creadores</h2>
       </div>
       <div class="credits-card">
-        <div class="credits-logo">E</div>
-        <div class="credits-app" style="font-size: 20px; font-weight: 800; margin-bottom: 8px;">Editum <span style="font-weight: 500; color: var(--faint); font-size: 13px;">v0.6.1</span></div>
+        <img class="credits-logo" src="assets/icono.png" alt="Icono de Editum" />
+        <div class="credits-app" style="font-size: 20px; font-weight: 800; margin-bottom: 8px;">Editum <span style="font-weight: 500; color: var(--faint); font-size: 13px;">v0.7.1</span></div>
         <div class="author">Creado por José M.C — <a href="https://github.com/josepin2" target="_blank" rel="noopener">Josepin2 (GitHub)</a></div>
         <div class="rights">Derechos del autor del software. 2027.</div>
         <a class="email" href="mailto:josetubicenter@gmail.com">josetubicenter@gmail.com</a>

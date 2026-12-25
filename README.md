@@ -8,7 +8,7 @@ publicada con GitHub Pages. El código fuente no se distribuye.
 
 - 🌐 **Página web:** https://josepin2.github.io/Editum/
 - ⬇ **Descargar la última versión:** https://github.com/josepin2/Editum/releases/latest
-- 📦 **Instalador 0.6.1:** [Editum_0.6.1_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.6.1_x64-setup.exe)
+- 📦 **Instalador 0.7.1:** [Editum_0.7.1_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.7.1_x64-setup.exe)
 
 ![Editum](docs/assets/editor.png)
 
@@ -25,6 +25,17 @@ Internet para editar.
 
 ### Características principales
 
+- **Nuevo icono y diseño dorado (0.7.1)**: icono propio de Editum (marco dorado, tira de película y
+  triángulo de reproducción dorado) en el ejecutable, el instalador y el desinstalador de Windows, la
+  barra de tareas, los accesos directos y la ventana «Acerca de Editum». El título de la barra
+  superior, los botones, la tarjeta de herramientas, el reproductor y los estados activos de
+  diálogos y paneles siguen la paleta dorada del icono.
+- **Proxies y calidad de previsualización (0.7.0)**: copias ligeras (1080p, 720p o 540p) de los
+  vídeos 2K/4K para editar con fluidez, generadas en segundo plano, con progreso y cancelación, y
+  reutilizadas entre sesiones; la exportación siempre usa los archivos originales.
+- **Importar carpetas y detectar duplicados (0.7.0)**: importación recursiva de carpetas, omisión de
+  duplicados por contenido (huella SHA-256) aunque tengan otro nombre e informe de importación con
+  lo importado, los duplicados y los errores.
 - **Actualizaciones descargadas directamente desde la app**: el botón «Actualizar» / «Descargar»
   baja el instalador dentro de Editum, con progreso y verificación SHA-256, y lo guarda en
   Descargas; no hace falta abrir el navegador ni iniciar sesión en GitHub (sin líos de 2FA).
