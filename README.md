@@ -8,7 +8,7 @@ publicada con GitHub Pages. El código fuente no se distribuye.
 
 - 🌐 **Página web:** https://josepin2.github.io/Editum/
 - ⬇ **Descargar la última versión:** https://github.com/josepin2/Editum/releases/latest
-- 📦 **Instalador 0.7.5:** [Editum_0.7.5_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.7.5_x64-setup.exe)
+- 📦 **Instalador 0.8.0:** [Editum_0.8.0_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.8.0_x64-setup.exe)
 
 ![Editum](docs/assets/editor.png)
 
@@ -25,6 +25,26 @@ Internet para editar.
 
 ### Características principales
 
+- **Pluma de máscaras en el monitor (0.8.0)**: botón de la pluma en la barra superior del monitor y
+  opción «Dibujar con la pluma en el monitor» en Efectos → Máscara. Cada clic añade un vértice (hasta
+  48) con línea elástica; desde 3 vértices la zona marcada se recorta en directo y deja ver la capa de
+  abajo (por ejemplo, una foto debajo de un vídeo). Se cierra con clic en el primer vértice, doble clic
+  o Enter; Esc cancela y Retroceso/Supr o clic derecho quitan el último vértice. Funciona en vídeo,
+  imagen, forma y texto.
+- **Suavizado (pluma) en % y barra de máscara (0.8.0)**: al cerrar la forma la barra no desaparece;
+  permite ajustar el calado del borde de 0 a 25 % en pasos de 0,5 % (mostrado en % y píxeles), cambiar
+  entre «Recortar» y «Solo dentro», Redibujar con la pluma, Quitar u Ocultar. También en Efectos del
+  clip → Máscara. Las máscaras se exportan rasterizadas con el suavizado ya aplicado, de forma rápida
+  y fiel incluso con polígonos de 48 vértices y capas animadas.
+- **Guardar fotograma en PNG (0.8.0)**: en el menú contextual de un clip de vídeo, «Guardar fotograma
+  en PNG…» pregunta dónde guardarlo y genera el fotograma del cabezal sin pérdida a la resolución
+  original del vídeo (misma calidad y nitidez, aunque el proyecto tenga otra resolución), con sus
+  propiedades aplicadas (efectos, color, máscara, posición, escala, animaciones, fundidos,
+  estabilización).
+- **Barra del monitor arriba (0.8.0)**: zoom, Ajustar, Mover, Pluma, Guías, PROXY y pantalla completa
+  están en la fila superior de la aplicación, a la altura del botón Mezclador y centrados sobre el
+  panel del vídeo, para no tapar el reproductor; las barras de pluma y máscara también se muestran ahí
+  mientras se dibuja o ajusta (en pantalla completa vuelven al monitor).
 - **Estabilización de vídeo (0.7.5)**: corrige los temblores de la cámara con dos pasadas de FFmpeg
   (`vidstabdetect` + `vidstabtransform`). Botón nuevo en la tarjeta de herramientas junto al monitor y
   opciones «Estabilizar vídeo…» en el menú contextual de los clips de vídeo y «Estabilizar vídeo de la
