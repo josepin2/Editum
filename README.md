@@ -8,7 +8,7 @@ publicada con GitHub Pages. El código fuente no se distribuye.
 
 - 🌐 **Página web:** https://josepin2.github.io/Editum/
 - ⬇ **Descargar la última versión:** https://github.com/josepin2/Editum/releases/latest
-- 📦 **Instalador 0.7.4:** [Editum_0.7.4_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.7.4_x64-setup.exe)
+- 📦 **Instalador 0.7.5:** [Editum_0.7.5_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.7.5_x64-setup.exe)
 
 ![Editum](docs/assets/editor.png)
 
@@ -25,6 +25,27 @@ Internet para editar.
 
 ### Características principales
 
+- **Estabilización de vídeo (0.7.5)**: corrige los temblores de la cámara con dos pasadas de FFmpeg
+  (`vidstabdetect` + `vidstabtransform`). Botón nuevo en la tarjeta de herramientas junto al monitor y
+  opciones «Estabilizar vídeo…» en el menú contextual de los clips de vídeo y «Estabilizar vídeo de la
+  pista…» en el de la pista. Preajustes Suave, Media (recomendada) y Fuerte y ajustes finos de temblor
+  (1–10), suavizado (1–60 fotogramas), zoom extra de recorte (0–20 %) y zoom óptimo automático. La copia
+  estabilizada se guarda en la caché de Editum, se ve en la vista previa y se usa al exportar (se genera
+  si falta); el archivo original nunca se modifica y se deshace en un solo paso.
+- **Preajustes de exportación guardados (0.7.5)**: selector en la ventana «Exportar vídeo» con
+  «Como el proyecto», YouTube 1080p, YouTube 4K, Vertical 4K y Vertical Full HD (Shorts / Reels /
+  TikTok), Cuadrado Full HD (Instagram), Archivo de máxima calidad y HD 720p (archivo ligero). Ajustan
+  resolución, fps y calidad de una vez; con «Guardar preajuste…» se guardan los ajustes actuales con un
+  nombre propio (se actualizan si repites nombre), se eliminan con «Eliminar» y se recuerdan entre
+  sesiones.
+- **Exportación nítida en pantallas grandes (0.7.5)**: el texto y las formas ampliados con animación de
+  escala (Rebote, Zoom, Giro, Pulso, fotogramas clave) se dibujan a su escala máxima y se reducen por
+  fotograma, y los vídeos e imágenes con más resolución que el lienzo (4K en un proyecto Full HD, zoom
+  digital, escala mayor que 1…) se encajan a la resolución real de la fuente (hasta 4K UHD) antes de
+  reducirse al tamaño final. Se acabó el texto y las formas pixelados o borrosos en Full HD, 2K y 4K.
+- **Textos de ayuda de la tarjeta de herramientas (0.7.5)**: al pasar el ratón por los botones junto al
+  monitor, la descripción de cada uno aparece a la derecha de toda la tarjeta, por encima del resto y
+  partida en varias líneas si es larga.
 - **Actualización en un solo clic corregida (0.7.4)**: al pulsar «Instalar ahora», el instalador se
   abre fuera del proceso de Editum (a través del Explorador) y Editum se cierra automáticamente justo
   después, de modo que la instalación continúa sin el aviso «Editum está abierto» y sin que se cierre
