@@ -8,7 +8,7 @@ publicada con GitHub Pages. El código fuente no se distribuye.
 
 - 🌐 **Página web:** https://josepin2.github.io/Editum/
 - ⬇ **Descargar la última versión:** https://github.com/josepin2/Editum/releases/latest
-- 📦 **Instalador 0.8.0:** [Editum_0.8.0_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.8.0_x64-setup.exe)
+- 📦 **Instalador 0.9.0:** [Editum_0.9.0_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.9.0_x64-setup.exe)
 
 ![Editum](docs/assets/editor.png)
 
@@ -25,6 +25,11 @@ Internet para editar.
 
 ### Características principales
 
+- **Pestañas de proyecto (0.9.0)**: trabaja con varios proyectos a la vez en la misma instancia de Editum, como pestañas de un navegador. Cada pestaña conserva su proyecto, ruta, historial de deshacer/rehacer, selección, miniaturas, proxies y posición de reproducción. Cerrar una pestaña siempre pide confirmación. Arrastra una pista a otra pestaña para moverla de proyecto o copia clips (vídeo, música, imágenes, textos y formas) entre pestañas eligiendo la pista de destino, sin borrar el original.
+- **Arrastrar archivos y carpetas desde el PC (0.9.0)**: suéltalos desde el Explorador de Windows sobre la biblioteca de medios para importarlos (sin duplicados) o sobre una pista de la línea de tiempo para importarlos y colocarlos como clips en ese instante; si son varios archivos o una carpeta se colocan en secuencia, y sobre el resto de la línea de tiempo se añaden al final. Las pistas bloqueadas lo impiden con un aviso.
+- **Efectos de audio con calidad (0.9.0)**: puerta de ruido (umbral, reducción, ataque y liberación), filtros paso alto y paso bajo (12 dB/octava), delay con realimentación y reverb por convolución (cola de 0,3 a 6 s, pre-retardo y mezcla), en cadena con el compresor y con el mismo resultado en la vista previa y al exportar.
+- **Exportar solo un rango (0.9.0)**: en Exportar vídeo elige «Solo un rango», usa las marcas In/Out o el cabezal como inicio y fin, o pulsa «Exportar rango» junto a los controles In/Out. El MP4 contiene exactamente ese tramo con todos sus efectos, animaciones, transiciones y audio.
+- **Control de zoom de la línea de tiempo (0.9.0)**: barras de zoom estirables y sincronizadas (barra de herramientas y barra inferior fina dorada) que acortan o alargan los clips en la pista en tiempo real, con zoom anclado al cabezal, hasta 2400 px/s (80 px por fotograma a 30 fps) con marcas de fotograma en la regla y hasta 0,01 px/s sin tope por la derecha; «Ver todo» encaja el proyecto completo y la vista se desplaza con el botón central del ratón o Shift+rueda.
 - **Pluma de máscaras en el monitor (0.8.0)**: botón de la pluma en la barra superior del monitor y
   opción «Dibujar con la pluma en el monitor» en Efectos → Máscara. Cada clic añade un vértice (hasta
   48) con línea elástica; desde 3 vértices la zona marcada se recorta en directo y deja ver la capa de
