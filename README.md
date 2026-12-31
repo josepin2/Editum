@@ -8,7 +8,7 @@ publicada con GitHub Pages. El código fuente no se distribuye.
 
 - 🌐 **Página web:** https://josepin2.github.io/Editum/
 - ⬇ **Descargar la última versión:** https://github.com/josepin2/Editum/releases/latest
-- 📦 **Instalador 0.9.0:** [Editum_0.9.0_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.9.0_x64-setup.exe)
+- 📦 **Instalador 0.9.1:** [Editum_0.9.1_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.9.1_x64-setup.exe)
 
 ![Editum](docs/assets/editor.png)
 
@@ -25,6 +25,8 @@ Internet para editar.
 
 ### Características principales
 
+- **Curvas de fundido para audio y vídeo (0.9.1)**: cada fundido manual (entrada y salida por separado) permite elegir su curva en Propiedades, con una miniatura: **Lineal** (velocidad constante), **Suave** (curva en S) o **Exponencial** (empieza muy despacio y acelera al final). Se aplica a la opacidad y al volumen con las mismas fórmulas que FFmpeg (`tri`, `hsin` y `exp`) en la vista previa y en la exportación, y la línea de tiempo dibuja la forma real de la rampa en el clip.
+- **Indicadores de saturación CLIP y avisos (0.9.1)**: todos los vúmetros de la Consola de sonido se encienden en rojo cuando el pico supera 0 dBFS, permanecen encendidos unos segundos y se reinician con un clic; el vúmetro máster mide la mezcla final. Si un clip satura durante la reproducción aparece un aviso flotante con su nombre y el pico alcanzado (p. ej. «+1,6 dBFS») y su fila queda marcada en rojo en la consola. Al exportar, la mezcla final se mide con `astats` y, si supera 0 dBFS, la ventana muestra «Exportación completada, pero la mezcla satura» con el pico alcanzado.
 - **Pestañas de proyecto (0.9.0)**: trabaja con varios proyectos a la vez en la misma instancia de Editum, como pestañas de un navegador. Cada pestaña conserva su proyecto, ruta, historial de deshacer/rehacer, selección, miniaturas, proxies y posición de reproducción. Cerrar una pestaña siempre pide confirmación. Arrastra una pista a otra pestaña para moverla de proyecto o copia clips (vídeo, música, imágenes, textos y formas) entre pestañas eligiendo la pista de destino, sin borrar el original.
 - **Arrastrar archivos y carpetas desde el PC (0.9.0)**: suéltalos desde el Explorador de Windows sobre la biblioteca de medios para importarlos (sin duplicados) o sobre una pista de la línea de tiempo para importarlos y colocarlos como clips en ese instante; si son varios archivos o una carpeta se colocan en secuencia, y sobre el resto de la línea de tiempo se añaden al final. Las pistas bloqueadas lo impiden con un aviso.
 - **Efectos de audio con calidad (0.9.0)**: puerta de ruido (umbral, reducción, ataque y liberación), filtros paso alto y paso bajo (12 dB/octava), delay con realimentación y reverb por convolución (cola de 0,3 a 6 s, pre-retardo y mezcla), en cadena con el compresor y con el mismo resultado en la vista previa y al exportar.
@@ -156,12 +158,13 @@ Internet para editar.
   clave de Brillo, Contraste, Saturación y Desenfoque se editan directamente en Efectos.
 - **Máscaras, 3D y pantalla dividida**: máscaras con formas y pluma, deformación 3D libre,
   zona visible/pantalla dividida y formato anamórfico 2.39:1 por pista.
-- **Audio y mezclador**: volumen y paneo por clip y pista, mute/solo, vúmetros, modo
-  mono/estéreo y compresor por clip.
+- **Audio y mezclador**: volumen y paneo por clip y pista, mute/solo, vúmetros con
+  indicadores CLIP, curvas de fundido (lineal, suave y exponencial), modo mono/estéreo
+  y compresor por clip.
 - **Voz en off y Voz IA**: grabación con micrófono en WAV sin pérdida y generación de
   locuciones en español con voces de Microsoft Edge.
 - **Exportación MP4 H.264 + AAC** con aceleración por hardware (NVIDIA NVENC, Intel Quick
-  Sync, AMD AMF) y reintento automático en CPU.
+  Sync, AMD AMF), reintento automático en CPU y aviso si la mezcla satura (pico en dBFS).
 - **Actualizaciones integradas sin navegador**: la aplicación comprueba si hay una versión nueva
   publicada en este repositorio, descarga el instalador dentro de la propia app (con progreso,
   porcentaje, tamaño y verificación SHA-256) y, al terminar, «Instalar ahora» lo ejecuta
