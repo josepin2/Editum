@@ -239,14 +239,14 @@
       <a href="#creditos">Créditos</a>
     </nav>
     <div class="top-spacer"></div>
-    <a class="btn btn-primary btn-sm" href="https://github.com/josepin2/Editum/releases/latest/download/Editum_0.9.2_x64-setup.exe">Descargar</a>
+    <a class="btn btn-primary btn-sm" href="https://github.com/josepin2/Editum/releases/latest/download/Editum_0.9.3_x64-setup.exe">Descargar</a>
   </div>
 </header>
 
 <main id="inicio">
   <div class="wrap">
     <section class="hero" style="padding-bottom: 0;">
-      <span class="pill"><span class="dot"></span> Versión 0.9.2 · Windows 10/11 · 100 % local</span>
+      <span class="pill"><span class="dot"></span> Versión 0.9.3 · Windows 10/11 · 100 % local</span>
       <h1 class="hero-title">Edita vídeo en tu PC. <span class="grad">Sin nube y sin límites.</span></h1>
       <p class="hero-sub">
         Editum es un editor de vídeo de escritorio <b>portable</b> inspirado en los grandes,
@@ -258,11 +258,11 @@
         sin duplicados, bucle In/Out, atajos personalizables y chuleta integrada, vista previa a pantalla
         completa, zoom y encuadre del monitor, guías y zonas seguras, modo enfoque, línea de tiempo
         multipista, efectos de color completos, modos de fusión, plantillas de títulos, animaciones y
-        seguimiento de rótulos, formas y voz con IA. Todo se procesa en tu equipo: tus archivos nunca
+        seguimiento de rótulos, formas y voz con IA, inspector reorganizado con buscador, «Aplicar a todo lo siguiente», barra única de navegación y zoom, pistas claras, línea de tiempo virtualizada y caché de efectos. Todo se procesa en tu equipo: tus archivos nunca
         salen de él.
       </p>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="https://github.com/josepin2/Editum/releases/latest/download/Editum_0.9.2_x64-setup.exe">⬇ Descargar para Windows</a>
+        <a class="btn btn-primary" href="https://github.com/josepin2/Editum/releases/latest/download/Editum_0.9.3_x64-setup.exe">⬇ Descargar para Windows</a>
         <a class="btn btn-ghost" href="https://github.com/josepin2/Editum" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
       <div class="hero-meta">
@@ -391,12 +391,12 @@
       </div>
       <div class="download-card">
         <div>
-          <h3>Editum 0.9.2 para Windows</h3>
+          <h3>Editum 0.9.3 para Windows</h3>
           <p>
             Instalador NSIS para Windows 10/11 de 64 bits. Incluye el motor de procesamiento,
             FFmpeg y WebView2 embebido, así que funciona incluso en equipos sin conexión.
           </p>
-          <a class="btn btn-primary" href="https://github.com/josepin2/Editum/releases/latest/download/Editum_0.9.2_x64-setup.exe">⬇ Descargar Editum_0.9.2_x64-setup.exe</a>
+          <a class="btn btn-primary" href="https://github.com/josepin2/Editum/releases/latest/download/Editum_0.9.3_x64-setup.exe">⬇ Descargar Editum_0.9.3_x64-setup.exe</a>
           <div style="margin-top: 12px;">
             <a href="https://github.com/josepin2/Editum/releases" target="_blank" rel="noopener">Ver todas las versiones en GitHub →</a>
           </div>
@@ -408,7 +408,18 @@
           </div>
         </div>
         <div class="notes">
-          <h4>Novedades de la 0.9.2</h4>
+          <h4>Novedades de la 0.9.3</h4>
+          <ul>
+            <li><b>Inspector reorganizado</b>: pestañas por dominio (Vídeo/Imagen, Audio, Tiempo, Animación, Transiciones, Info; Texto/Forma y Aspecto en textos y formas), secciones cortas y ordenadas, buscador de ajustes que salta y resalta el control, indicadores de ajustes activos y fotogramas clave, y ficha compacta del clip.</li>
+            <li><b>«Aplicar a todo lo siguiente»</b>: en las secciones de efectos (Color y luz, Estilo, Entrada y salida, Fundidos, Máscara, Geometría, Compresor y Efectos de audio) un botón copia esos ajustes a todos los clips que vienen después en la misma pista, sean de audio o vídeo, en un solo paso de deshacer.</li>
+            <li><b>Barra única «Vista y zoom»</b>: una sola barra bajo la línea de tiempo para desplazarse por el proyecto (arrastrando la ventana, haciendo clic en la pista o con la rueda) y para hacer zoom (arrastrando sus bordes ◀ ▶, con el borde opuesto fijo); también con teclado (+/−, 0 para «Ver todo», flechas).</li>
+            <li><b>Línea de tiempo virtualizada</b>: solo se dibujan los clips y las marcas de regla visibles (con margen), los clips seleccionados siempre montados y capas memorizadas; los proyectos con cientos de clips van fluidos.</li>
+            <li><b>Caché de renderizado de efectos</b>: filtros CSS y SVG, máscaras y deformaciones 3D se calculan una vez y se reutilizan; las capas con efectos estáticos no se repintan en cada fotograma, manteniendo los FPS con muchos filtros.</li>
+            <li><b>Cabeceras de pista claras y delimitadas</b>: 300 px de ancho, número de pista, franja de color según el material, nombre a 13 px, botones M (rojo) y S (verde) agrupados en su cápsula, candado/ojo/anamórfico aparte, separadores oscuros entre pistas y filas alternas. Altura por defecto de 68 px y modo «Compacto» de 54 px con controles cómodos.</li>
+            <li><b>Animación mejor organizada</b>: reúne Entrada y salida, Fundidos, Zoom digital, Animación continua (texto) y Fotogramas clave; pestañas y secciones más amplias.</li>
+            <li><b>Transiciones</b>: solo empareja clips visuales realmente consecutivos en la pista.</li>
+          </ul>
+          <h4 style="margin-top:14px;">Novedades de la 0.9.2</h4>
           <ul>
             <li><b>Previsualización de medios en la biblioteca</b>: botón ▶ en las miniaturas de vídeo y audio y opción «Previsualizar vídeo/audio» en el menú contextual, con reproductor propio y pausa de la línea de tiempo mientras está abierto.</li>
             <li><b>Volumen en la línea de tiempo</b>: cada clip con audio tiene una línea de volumen arrastrable (Shift para ajuste fino, doble clic al 100 %), con indicador ♪ N % y deshacer en un solo paso. Cabeceras de pista con M y S clicables, altura mínima de pista de 48 px y barra de desplazamiento horizontal.</li>
@@ -483,7 +494,7 @@
       </div>
       <div class="credits-card">
         <img class="credits-logo" src="assets/icono.png" alt="Icono de Editum" />
-        <div class="credits-app" style="font-size: 20px; font-weight: 800; margin-bottom: 8px;">Editum <span style="font-weight: 500; color: var(--faint); font-size: 13px;">v0.9.2</span></div>
+        <div class="credits-app" style="font-size: 20px; font-weight: 800; margin-bottom: 8px;">Editum <span style="font-weight: 500; color: var(--faint); font-size: 13px;">v0.9.3</span></div>
         <div class="author">Creado por José M.C — <a href="https://github.com/josepin2" target="_blank" rel="noopener">Josepin2 (GitHub)</a></div>
         <div class="rights">Derechos del autor del software. 2027.</div>
         <a class="email" href="mailto:josetubicenter@gmail.com">josetubicenter@gmail.com</a>
