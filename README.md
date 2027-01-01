@@ -8,7 +8,7 @@ publicada con GitHub Pages. El código fuente no se distribuye.
 
 - 🌐 **Página web:** https://josepin2.github.io/Editum/
 - ⬇ **Descargar la última versión:** https://github.com/josepin2/Editum/releases/latest
-- 📦 **Instalador 0.9.1:** [Editum_0.9.1_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.9.1_x64-setup.exe)
+- 📦 **Instalador 0.9.2:** [Editum_0.9.2_x64-setup.exe](https://github.com/josepin2/Editum/releases/latest/download/Editum_0.9.2_x64-setup.exe)
 
 ![Editum](docs/assets/editor.png)
 
@@ -25,6 +25,10 @@ Internet para editar.
 
 ### Características principales
 
+- **Previsualización de medios en la biblioteca (0.9.2)**: botón ▶ en las miniaturas de vídeo y audio y opción «Previsualizar vídeo/audio» en el menú contextual, con reproductor propio y pausa de la línea de tiempo mientras está abierto.
+- **Volumen en la línea de tiempo y cabeceras de pista (0.9.2)**: cada clip con audio dibuja una línea de volumen arrastrable (Shift para ajuste fino, doble clic al 100 %), con indicador ♪ N % y deshacer en un solo paso. Las cabeceras de pista tienen botones M y S clicables en dos filas, altura mínima de 48 px y la línea de tiempo incorpora barra de desplazamiento horizontal.
+- **Exportación fiable en proyectos largos y audio sin cortes (0.9.2)**: el filtergraph se pasa a FFmpeg desde un archivo (-/filter_complex o -filter_complex_script), evitando el error 206 de Windows en proyectos con muchos clips. El audio de cada clip se extrae con medio segundo de pre-roll y `atrim` (sin silencios ni desfases en las uniones de música MP3 troceada) y se coloca con `adelay` en muestras a 48 kHz. En una exportación de prueba de 353 s: 0 huecos (antes 4 huecos y 4 caídas).
+- **Separar audio y cortes más estables (0.9.2)**: al separar el audio de un vídeo se coloca en la primera pista inferior con hueco libre en ese tramo, sin mover las pistas existentes. El clip entrante espera en su primer fotograma durante la precarga, el saliente se conserva hasta completar el corte y el reloj sigue al AudioContext real para no reiniciar el audio si la ventana queda tapada o minimizada. El mezclador muestra solo la tira de cada pista, sin lista duplicada de clips.
 - **Curvas de fundido para audio y vídeo (0.9.1)**: cada fundido manual (entrada y salida por separado) permite elegir su curva en Propiedades, con una miniatura: **Lineal** (velocidad constante), **Suave** (curva en S) o **Exponencial** (empieza muy despacio y acelera al final). Se aplica a la opacidad y al volumen con las mismas fórmulas que FFmpeg (`tri`, `hsin` y `exp`) en la vista previa y en la exportación, y la línea de tiempo dibuja la forma real de la rampa en el clip.
 - **Indicadores de saturación CLIP y avisos (0.9.1)**: todos los vúmetros de la Consola de sonido se encienden en rojo cuando el pico supera 0 dBFS, permanecen encendidos unos segundos y se reinician con un clic; el vúmetro máster mide la mezcla final. Si un clip satura durante la reproducción aparece un aviso flotante con su nombre y el pico alcanzado (p. ej. «+1,6 dBFS») y su fila queda marcada en rojo en la consola. Al exportar, la mezcla final se mide con `astats` y, si supera 0 dBFS, la ventana muestra «Exportación completada, pero la mezcla satura» con el pico alcanzado.
 - **Pestañas de proyecto (0.9.0)**: trabaja con varios proyectos a la vez en la misma instancia de Editum, como pestañas de un navegador. Cada pestaña conserva su proyecto, ruta, historial de deshacer/rehacer, selección, miniaturas, proxies y posición de reproducción. Cerrar una pestaña siempre pide confirmación. Arrastra una pista a otra pestaña para moverla de proyecto o copia clips (vídeo, música, imágenes, textos y formas) entre pestañas eligiendo la pista de destino, sin borrar el original.
